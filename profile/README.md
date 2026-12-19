@@ -30,9 +30,34 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 
 ## Product Preview
 
-| Overview | Team Builder | Battle Arena | Pokédex |
-|---|---|---|---|
-| ![Landing](https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png) | ![Team Builder](https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png) | ![Battle Arena](https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png) | ![Pokédex](https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png) |
+### Overview & Live Telemetry
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png" alt="Landing overview and live telemetry" width="100%">
+</p>
+
+| Team Builder (Pre-Battle AI Picker) | Interactive 151-Species Pokédex |
+|---|---|
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png" alt="Team Builder with pre-battle AI picker and 100/100 coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png" alt="Interactive Gen-1 Pokédex" width="100%"> |
+
+### Unified Zero-Scroll Battle Arena — Desktop & Mobile
+
+<table>
+  <tr>
+    <th align="center" width="76%">Desktop Arena (1280×720 · Zero Scroll · MCTS Coach)</th>
+    <th align="center" width="24%">Mobile Arena (390×844)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png" alt="Redesigned zero-scroll desktop battle arena with MCTS Coach" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png" alt="Dedicated zero-scroll mobile battle arena" width="100%"></td>
+  </tr>
+</table>
+
+### Post-Battle Summary & Full Combat Record
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
+</p>
 
 ---
 
@@ -41,10 +66,10 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 | Pillar | What It Demonstrates |
 |---|---|
 | **Battle Engine Architecture** | Strict layered DAG (`src/` → `src/session/` → `src/server/` → legacy `src/ui/`). Refactored a 3,153-line monolith into 7 focused modules while keeping test patch hooks compatible. |
-| **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode runs a pure TypeScript engine inspired by `@pkmn/sim` with seeded PRNG, IndexedDB, and Service Worker caching. |
-| **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) plus a Teaching Mode that surfaces live win-rate bars and per-move win-rate deltas. |
-| **Modern Full-Stack UX** | Bilingual (EN/ZH), 4 CSS-variable themes, drag-and-drop Player & Opponent team builders, live 0–100 type-coverage scoring, and a viewport-locked zero-scroll battle arena. |
-| **DevOps & Verification** | GitHub Actions runs pytest, TypeScript build, Vitest, Docker image builds, and end-to-end `cd-verify` reverse-proxy smoke tests. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
+| **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode bundles a 676 KB static catalog + 604 preloaded assets in IndexedDB & Service Worker so disconnecting only affects online battles. |
+| **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) selected **before battle**, plus a Teaching Mode surfacing live win-rate bars and per-move win-rate deltas. |
+| **Modern Full-Stack UX** | Bilingual (EN/ZH), 4 CSS-variable themes, drag-and-drop Player & Opponent team builders, greedy max-score Quick Starter, unified **Desktop + Mobile zero-scroll battle arena**, and a full scrollable post-battle summary screen. |
+| **DevOps & Verification** | GitHub Actions runs pytest (`635+`), TypeScript build, Vitest (`117`), Docker image builds, and end-to-end `cd-verify` reverse-proxy smoke tests. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
 
 ---
 
