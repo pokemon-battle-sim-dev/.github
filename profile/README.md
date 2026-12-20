@@ -21,10 +21,11 @@ Independently evolved and maintained by **Yichen Wu**.
 What started as a **two-week course project** (a single-file Python/Streamlit prototype) grew through continuous engineering refactoring into a full-stack battle simulation platform with:
 
 - A **modular, UI-agnostic Python rule engine** (7 acyclic subsystems, 937 moves cataloged)
-- A **browser-first TypeScript local engine** with IndexedDB catalog caching & Service Worker offline support
+- A **browser-first TypeScript local engine** locked to Python via shared parity vectors (`parity_vectors.json`), with IndexedDB caching & Service Worker offline support
 - A **FastAPI contract layer** with per-battle concurrency isolation and deterministic `BattleEvent` streaming
-- **Multi-tier tactical AI + MCTS Coach Mode** (real-time win-rate estimation & per-move delta guidance)
-- **Automated CI/CD & cloud-native packaging** (pytest, Vitest, Docker Compose `cd-verify`, release-only `cd-deploy`, single-image monolith, and K3s/Helm reference manifests)
+- **Multi-tier tactical AI + PUCT Move & Switch MCTS Coach** (calibrated sigmoid win-rate deltas ranking both moves and reserve switches)
+- **GitHub-style Trainer Hub & Squad Vault** (offline IndexedDB accounts, customizable banners/avatars/titles, RPG points, `pokemonbuilder.app`-inspired 6-slot team decks, hover stat/moveset cards, and `YOUR MVP` + `ENEMY MVP` post-battle summaries)
+- **Automated Release Factory** (pytest, Vitest `153`, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, pre-release effective SLOC tracking `61,566`, single-image monolith, and K3s/Helm reference manifests)
 
 ---
 
@@ -67,9 +68,9 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 |---|---|
 | **Battle Engine Architecture** | Strict layered DAG (`src/` → `src/session/` → `src/server/` → legacy `src/ui/`). Refactored a 3,153-line monolith into 7 focused modules while keeping test patch hooks compatible. |
 | **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode bundles a 676 KB static catalog + 604 preloaded assets in IndexedDB & Service Worker so disconnecting only affects online battles. |
-| **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) selected **before battle**, plus a Teaching Mode surfacing live win-rate bars and per-move win-rate deltas. |
-| **Modern Full-Stack UX** | Bilingual (EN/ZH), 4 CSS-variable themes, drag-and-drop Player & Opponent team builders, greedy max-score Quick Starter, unified **Desktop + Mobile zero-scroll battle arena**, and a full scrollable post-battle summary screen. |
-| **DevOps & Verification** | GitHub Actions runs pytest (`635+`), TypeScript build, Vitest (`117`), Docker image builds, and end-to-end `cd-verify` reverse-proxy smoke tests. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
+| **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) selected **before battle**, plus a calibrated sigmoid PUCT Coach Mode ranking **both moves and reserve switches** (including forced switches). |
+| **Trainer Hub & Vault UX** | Bilingual (EN/ZH), 4-step Setup Wizard, dedicated **Squad Vault** with hover stat/moveset cards, GitHub-style Trainer Profile (avatars, banners, points, unlockable titles), `pokemonbuilder.app`-style 6-slot team decks, unified Desktop + Mobile zero-scroll arena, and **Your MVP + Enemy MVP** summaries. |
+| **Release Factory & Verification** | GitHub Actions runs pytest (`635+`), TypeScript build, Vitest (`153`), Docker `cd-verify`, **green-PR auto-merge**, **post-merge `main` CI dispatch**, and **pre-release effective SLOC tracking (`61,566` SLOC)**. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
 
 ---
 
@@ -101,6 +102,6 @@ Pokémon and all related names, sprites, and trademarks belong to Nintendo, Game
 - **在线展示站**：[GitHub Pages Showcase](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/)
 - **主仓库**：[pokemon-battle-sim](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim)
 - **架构亮点**：引擎拆解为 7 个无循环依赖模块；收录 937 个招式；前端支持离线预加载、IndexedDB + Service Worker；提供玩家/对手双队伍拖拽构筑、实时属性覆盖评分、一屏免滚动战斗界面；AI 涵盖 `easy` / `normal` / `hard` / `expert` / `mcts` 五档并支持教学模式实时胜率提示。
-- **工程质量**：pytest + Vitest + Docker `cd-verify` 冒烟校验 + 仅正式版触发的 `cd-deploy.yml`；日常低成本运行使用 Docker Compose / 单镜像 Monolith，`deploy/k8s/` 提供 K3s 与 Helm 演示清单。
+- **工程质量**：`61,566` 有效 SLOC；pytest + Vitest（153）+ Docker `cd-verify` 冒烟校验 + 全绿 PR 自动合并 + 合并后 `main` 二次 CI + 发版前代码量统计 + 仅正式版触发的单镜像/部署流程；提供 4 步向导、独立队伍仓库悬停预览卡片、GitHub 风格训练家主页与积分头衔、Sigmoid 高灵敏度 PUCT 招式+换人双推荐教练模式及双方 MVP 结算。
 
 </details>
