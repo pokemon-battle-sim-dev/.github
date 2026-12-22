@@ -20,12 +20,12 @@ Independently evolved and maintained by **Yichen Wu**.
 
 What started as a **two-week course project** (a single-file Python/Streamlit prototype) grew through continuous engineering refactoring into a full-stack battle simulation platform with:
 
-- A **modular, UI-agnostic Python rule engine** (7 acyclic subsystems, 937 moves cataloged)
-- A **browser-first TypeScript local engine** locked to Python via shared parity vectors (`parity_vectors.json`), with IndexedDB caching & Service Worker offline support
-- A **FastAPI contract layer** with per-battle concurrency isolation and deterministic `BattleEvent` streaming
+- A **modular, UI-agnostic Python rule engine** (7 acyclic subsystems, 937 moves cataloged, **1,025 National Dex species**)
+- A **browser-first TypeScript local engine** locked to Python via shared parity vectors (`parity_vectors.json`), with IndexedDB caching, 4,100 local assets, & Service Worker offline support
+- A **FastAPI contract layer** with per-battle concurrency isolation, SQLite+JWT Trainer Accounts, and deterministic `BattleEvent` streaming
 - **Multi-tier tactical AI + PUCT Move & Switch MCTS Coach** (calibrated sigmoid win-rate deltas ranking both moves and reserve switches)
-- **GitHub-style Trainer Hub & Squad Vault** (offline IndexedDB accounts, customizable banners/avatars/titles, RPG points, `pokemonbuilder.app`-inspired 6-slot team decks, hover stat/moveset cards, and `YOUR MVP` + `ENEMY MVP` post-battle summaries)
-- **Automated Release Factory** (pytest, Vitest `153`, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, pre-release effective SLOC tracking `61,566`, single-image monolith, and K3s/Helm reference manifests)
+- **Rich Competitive & Casual Modes (v1.0.2)**: endless **Battle Tower** (with floor settlement persistence & battle-summary history), **PvP invite-code lobbies** with quick team selection, **Daily Challenge**, **Quiz**, **PokéPuzzle**, **Type Chart**, **Damage Calc**, and **Tier List**
+- **Automated Release Factory** (pytest, Vitest `1,008` tests across 90 files, ESLint, Playwright E2E, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, pre-release effective SLOC tracking, single-image monolith, and K3s/Helm reference manifests)
 
 ---
 
@@ -67,10 +67,10 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 | Pillar | What It Demonstrates |
 |---|---|
 | **Battle Engine Architecture** | Strict layered DAG (`src/` → `src/session/` → `src/server/` → legacy `src/ui/`). Refactored a 3,153-line monolith into 7 focused modules while keeping test patch hooks compatible. |
-| **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode bundles a 676 KB static catalog + 604 preloaded assets in IndexedDB & Service Worker so disconnecting only affects online battles. |
+| **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode bundles a ~1.9 MB 1,025-species National Dex catalog + 4,100 preloaded assets in IndexedDB & Service Worker so disconnecting only affects online battles. |
 | **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) selected **before battle**, plus a calibrated sigmoid PUCT Coach Mode ranking **both moves and reserve switches** (including forced switches). |
-| **Trainer Hub & Vault UX** | Bilingual (EN/ZH), 4-step Setup Wizard, dedicated **Squad Vault** with hover stat/moveset cards, GitHub-style Trainer Profile (avatars, banners, points, unlockable titles), `pokemonbuilder.app`-style 6-slot team decks, unified Desktop + Mobile zero-scroll arena, and **Your MVP + Enemy MVP** summaries. |
-| **Release Factory & Verification** | GitHub Actions runs pytest (`635+`), TypeScript build, Vitest (`153`), Docker `cd-verify`, **green-PR auto-merge**, **post-merge `main` CI dispatch**, and **pre-release effective SLOC tracking (`61,566` SLOC)**. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
+| **Modes, Tower & PvP (v1.0.2)** | Bilingual (EN/ZH) Neon Sticker UI, endless **Battle Tower** with CP progression & battle-summary history, **PvP invite-code lobbies** with quick team selection, Daily Challenge, Quiz, PokéPuzzle, Damage Calc, Tier List, continuous Lv.1–100 stat scaling, scrollable live feed, and color-coded summary logs. |
+| **Release Factory & Verification** | GitHub Actions runs pytest, ESLint, TypeScript build, Vitest (`1,008`), Playwright E2E, Docker `cd-verify`, **green-PR auto-merge**, **post-merge `main` CI dispatch**, and **pre-release effective SLOC tracking**. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
 
 ---
 
