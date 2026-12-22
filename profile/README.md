@@ -60,6 +60,16 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
   <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=v102" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
 </p>
 
+### Champion Challenge, Pokémon Pool & Tier List Lab
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-champion.png?v=v102b" alt="Champion Challenge gauntlet featuring five League Champions" width="100%">
+</p>
+
+| Grouped Pokémon Pool | Interactive Tier List Lab |
+|---|---|
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pool.png?v=v102b" alt="Grouped Pokémon Pool management" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-tierlist.png?v=v102b" alt="Interactive Tier List Lab" width="100%"> |
+
 ---
 
 ## Engineering Highlights
