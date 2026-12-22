@@ -1,6 +1,6 @@
 # Pokémon Battle Simulator
 
-**From a two-week course project to a full-stack, open-source turn-based battle simulation platform.**
+**From a two-week course project to a full-stack, Open-Core turn-based battle simulation platform.**
 
 [![CI](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/ci.yml)
 [![Docker & CD Verify](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/docker.yml/badge.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/docker.yml)
@@ -24,8 +24,8 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 - A **browser-first TypeScript local engine** locked to Python via shared parity vectors (`parity_vectors.json`), with IndexedDB caching, 4,100 local assets, & Service Worker offline support
 - A **FastAPI contract layer** with per-battle concurrency isolation, SQLite+JWT Trainer Accounts, and deterministic `BattleEvent` streaming
 - **Multi-tier tactical AI + PUCT Move & Switch MCTS Coach** (calibrated sigmoid win-rate deltas ranking both moves and reserve switches)
-- **Rich Competitive & Casual Modes (v1.0.2)**: endless **Battle Tower** (with Floor-1 team lock, Home progress badge, floor settlement persistence & battle-summary history), **Champion Challenge** (5 League Champions), **Daily Challenge**, **Daily Mimic Puzzle**, **PvP invite-code lobbies**, **Pokémon Pool**, **Forum & Meta**, **Quiz**, **PokéPuzzle**, **Type Chart**, **Damage Calc**, and **Tier List**
-- **Automated Release Factory & Transfer Speed**: pytest, Vitest (`1,040+` tests across 92 files), ESLint, Playwright E2E, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, nginx + FastAPI `gzip` compression (`-86.6%` on `catalog.json`), pre-release effective SLOC tracking, single-image monolith, and K3s/Helm reference manifests
+- **Rich Competitive & Casual Modes (v1.0.2+)**: endless **Battle Tower** (Floor-1 team lock, Home progress badge, floor settlement persistence & battle-summary history), **Champion Challenge** (5 League Champions), **Daily Challenge**, **Daily Mimic Puzzle**, **PvP invite-code lobbies**, **Online PvE** squad-size parity, **Pokémon Pool**, **Tier List Lab**, **Forum & Meta**, **Quiz**, **PokéPuzzle**, **Type Chart**, and **Damage Calc**
+- **Automated Release Factory & Transfer Speed**: pytest, Vitest (`1,042+` tests across 92 files), ESLint, Playwright E2E, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, nginx + FastAPI `gzip` compression (`-86.6%` on `catalog.json`), pre-release effective SLOC tracking, single-image monolith, and single-node **K3s + Public Deployment Plan**
 
 ---
 
