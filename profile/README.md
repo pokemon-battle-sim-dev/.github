@@ -10,8 +10,8 @@
 Independently evolved and maintained by **Yichen Wu**.
 
 [Live Showcase (GitHub Pages)](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/) ·
-[Main Repository](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim) ·
-[Releases](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/releases) ·
+[Open-Core Showcase](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/OPEN_CORE.md) ·
+[Releases (`v1.0.2`)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/releases/tag/v1.0.2) ·
 [Architecture](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/ARCHITECTURE.md)
 
 ---
