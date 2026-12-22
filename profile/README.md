@@ -5,7 +5,7 @@
 [![CI](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/ci.yml)
 [![Docker & CD Verify](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/docker.yml/badge.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/docker.yml)
 [![GitHub Pages](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/actions/workflows/pages.yml/badge.svg)](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-PolyForm_Noncommercial_1.0.0-blue.svg)](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/LICENSE)
 
 Independently evolved and maintained by **Yichen Wu**.
 
@@ -80,14 +80,14 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 - [Project README](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim)
 - [Architecture](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/ARCHITECTURE.md)
 - [API Contract](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/docs/api/API_CONTRACT.md)
-- [Deployment](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/DEPLOYMENT.md) · [K3s / Helm Demo](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/deploy/k8s/README.md)
+- [Deployment](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/DEPLOYMENT.md) · [Public Deployment Plan](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/docs/public-deployment-plan.md) · [K3s / Helm Demo](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/deploy/k8s/README.md)
 - [Changelog](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/CHANGELOG.md) · [Third-party notices](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/THIRD_PARTY_NOTICES.md)
 
 ---
 
 ## License & Credits
 
-Licensed under [Apache License 2.0](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/LICENSE).
+**Open-Core portfolio**: releases `<= v1.0.2` remain Apache License 2.0 (irrevocable); commits and releases after `v1.0.2` are licensed under [PolyForm Noncommercial License 1.0.0](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/LICENSE).
 Pokémon and all related names, sprites, and trademarks belong to Nintendo, Game Freak, and The Pokémon Company. Non-commercial fan project.
 
 <details>
@@ -102,6 +102,6 @@ Pokémon and all related names, sprites, and trademarks belong to Nintendo, Game
 - **在线展示站**：[GitHub Pages Showcase](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/)
 - **主仓库**：[pokemon-battle-sim](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim)
 - **架构亮点**：引擎拆解为 7 个无循环依赖模块；收录 937 个招式；前端支持离线预加载、IndexedDB + Service Worker；提供玩家/对手双队伍拖拽构筑、实时属性覆盖评分、一屏免滚动战斗界面；AI 涵盖 `easy` / `normal` / `hard` / `expert` / `mcts` 五档并支持教学模式实时胜率提示。
-- **工程质量**：`61,566` 有效 SLOC；pytest + Vitest（153）+ Docker `cd-verify` 冒烟校验 + 全绿 PR 自动合并 + 合并后 `main` 二次 CI + 发版前代码量统计 + 仅正式版触发的单镜像/部署流程；提供 4 步向导、独立队伍仓库悬停预览卡片、GitHub 风格训练家主页与积分头衔、Sigmoid 高灵敏度 PUCT 招式+换人双推荐教练模式及双方 MVP 结算。
+- **工程质量**：`61,566+` 有效 SLOC；pytest + Vitest（`1,042+`）+ Docker `cd-verify` 冒烟校验 + 全绿 PR 自动合并 + 合并后 `main` 二次 CI + 发版前代码量统计 + 仅正式版触发的单镜像/部署流程；提供 4 步向导、独立队伍仓库悬停预览卡片、GitHub 风格训练家主页与积分头衔、Sigmoid 高灵敏度 PUCT 招式+换人双推荐教练模式、冠军挑战、每日百变怪谜题、宝可梦池及双方 MVP 结算。
 
 </details>
