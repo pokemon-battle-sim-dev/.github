@@ -34,12 +34,12 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 ### Overview & Live Telemetry
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png" alt="Landing overview and live telemetry" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png?v=v102" alt="Landing overview and live telemetry" width="100%">
 </p>
 
 | Team Builder (Pre-Battle AI Picker) | Interactive 1,025-Species Pokédex |
 |---|---|
-| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png" alt="Team Builder with pre-battle AI picker and 100/100 coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png" alt="Interactive 1025-species National Pokédex" width="100%"> |
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png?v=v102" alt="Team Builder with pre-battle AI picker and 100/100 coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png?v=v102" alt="Interactive 1025-species National Pokédex" width="100%"> |
 
 ### Unified Zero-Scroll Battle Arena — Desktop & Mobile
 
@@ -49,15 +49,15 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
     <th align="center" width="24%">Mobile Arena (390×844)</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png" alt="Redesigned zero-scroll desktop battle arena with MCTS Coach" width="100%"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png" alt="Dedicated zero-scroll mobile battle arena" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png?v=v102" alt="Redesigned zero-scroll desktop battle arena with MCTS Coach" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png?v=v102" alt="Dedicated zero-scroll mobile battle arena" width="100%"></td>
   </tr>
 </table>
 
 ### Post-Battle Summary & Full Combat Record
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=v102" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
 </p>
 
 ---
