@@ -24,22 +24,22 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 - A **browser-first TypeScript local engine** locked to Python via shared parity vectors (`parity_vectors.json`), with IndexedDB caching, 4,100 local assets, & Service Worker offline support
 - A **FastAPI contract layer** with per-battle concurrency isolation, SQLite+JWT Trainer Accounts, and deterministic `BattleEvent` streaming
 - **Multi-tier tactical AI + PUCT Move & Switch MCTS Coach** (calibrated sigmoid win-rate deltas ranking both moves and reserve switches)
-- **Rich Competitive & Casual Modes (v1.0.2+)**: endless **Battle Tower** (Floor-1 team lock, Home progress badge, floor settlement persistence & battle-summary history), **Champion Challenge** (5 League Champions), **Daily Challenge**, **Daily Mimic Puzzle**, **PvP invite-code lobbies**, **Online PvE** squad-size parity, **Pokémon Pool**, **Tier List Lab**, **Forum & Meta**, **Quiz**, **PokéPuzzle**, **Type Chart**, and **Damage Calc**
-- **Automated Release Factory & Transfer Speed**: pytest, Vitest (`1,042+` tests across 92 files), ESLint, Playwright E2E, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, nginx + FastAPI `gzip` compression (`-86.6%` on `catalog.json`), pre-release effective SLOC tracking, single-image monolith, and single-node **K3s + Public Deployment Plan**
+- **Rich Competitive & Casual Modes (v1.0.2+)**: endless **Battle Tower** (Floor-1 team lock, Home progress badge, floor settlement persistence & battle-summary history), **Champion Challenge** (5 League Champions), **Daily Challenge**, **Daily Mimic Puzzle**, **PvP invite-code lobbies** (frontend + backend), **Online PvE** squad-size parity, **Pokémon Pool**, **Tier List Lab**, **Forum & Meta**, **Quiz**, **PokéPuzzle**, **Type Chart**, and **Damage Calc**
+- **Automated Release Factory & Transfer Speed**: pytest (`1,001` tests: 957 passed, 44 skipped at the final v1.0.2 tree) and Vitest (`1,125` tests across `103` files), ESLint, Playwright E2E, Docker `cd-verify`, green-PR auto-merge, post-merge `main` CI dispatch, nginx + FastAPI `gzip` compression (`-86.6%` on `catalog.json`), pre-release effective SLOC tracking (**`147,179` effective SLOC** at v1.0.2), single-image monolith, and single-node **K3s + Public Deployment Plan**
 
 ---
 
 ## Product Preview
 
-### Overview & Live Telemetry
+### Overview & Featured Matchup
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png?v=v102" alt="Landing overview and live telemetry" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png?v=20261225" alt="Overview dashboard in the default blue theme with trainer greeting, featured Champion Challenge, Battle Tower, Daily Mimic and activity cards" width="100%">
 </p>
 
-| Team Builder (Pre-Battle AI Picker) | Interactive 1,025-Species Pokédex |
+| Team Builder & Defensive Coverage | Interactive 1,025-Species Pokédex |
 |---|---|
-| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png?v=v102" alt="Team Builder with pre-battle AI picker and 100/100 coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png?v=v102" alt="Interactive 1025-species National Pokédex" width="100%"> |
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png?v=20261225" alt="Team Builder showing a three-Pokémon squad, team rating, and live defensive type-coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png?v=20261225" alt="Interactive National Dex Pokédex with type filters and base stat totals" width="100%"> |
 
 ### Unified Zero-Scroll Battle Arena — Desktop & Mobile
 
@@ -49,26 +49,28 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
     <th align="center" width="24%">Mobile Arena (390×844)</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png?v=v102" alt="Redesigned zero-scroll desktop battle arena with MCTS Coach" width="100%"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png?v=v102" alt="Dedicated zero-scroll mobile battle arena" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png?v=20261225" alt="Default-blue zero-scroll local desktop battle arena with Forretress against Sharpedo, HP cards and Coach-annotated moves" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png?v=20261225" alt="Dedicated zero-scroll mobile battle arena with symmetric HUD cards and touch-friendly moves" width="100%"></td>
   </tr>
 </table>
 
 ### Post-Battle Summary & Full Combat Record
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=v102" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=20261225" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
 </p>
 
 ### Champion Challenge, Pokémon Pool & Tier List Lab
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-champion.png?v=v102b" alt="Champion Challenge gauntlet featuring five League Champions" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-champion.png?v=20261225" alt="Champion Challenge gauntlet featuring Cynthia, Lance, Steven Stone, Red, and Leon" width="100%">
 </p>
 
-| Grouped Pokémon Pool | Interactive Tier List Lab |
+| Pokémon Pool (signed-out capture) | Interactive Tier List Lab |
 |---|---|
-| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pool.png?v=v102b" alt="Grouped Pokémon Pool management" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-tierlist.png?v=v102b" alt="Interactive Tier List Lab" width="100%"> |
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pool.png?v=20261225" alt="Pokémon Pool in the default blue theme showing the signed-out empty state" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-tierlist.png?v=20261225" alt="Tier List Lab in the default blue theme showing today's themed pool and an unranked board" width="100%"> |
+
+All nine captures are cold, logged-out visits on the default blue **Midnight** theme, regenerated on 2026-12-25 from the final v1.0.2 source. Greeting, Daily content and Tier List pools vary by date; quick-starter rolls vary by run, and the signed-out Pool capture shows its empty state.
 
 ---
 
@@ -79,8 +81,8 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 | **Battle Engine Architecture** | Strict layered DAG (`src/` → `src/session/` → `src/server/` → legacy `src/ui/`). Refactored a 3,153-line monolith into 7 focused modules while keeping test patch hooks compatible. |
 | **Dual Runtime & Offline-First** | Online React client replays authoritative server `BattleEvent` streams; local mode bundles a `1,025`-species National Dex catalog (`-86.6%` gzip) + `4,100` preloaded assets in IndexedDB & Service Worker so disconnecting only affects online battles. |
 | **Tactical AI & MCTS Coach** | 5 AI tiers (`easy` / `normal` / `hard` / `expert` / `mcts`) selected **before battle**, plus a calibrated sigmoid PUCT Coach Mode ranking **both moves and reserve switches** (including forced switches). |
-| **Modes, Tower & PvP (v1.0.2)** | Bilingual (EN/ZH) Neon Sticker UI, endless **Battle Tower** with Home progress & summary history, **Champion Challenge** (5 Champions), **Daily Mimic Puzzle**, **PvP invite-code lobbies**, **Pokémon Pool**, **Forum & Meta**, Daily Challenge, Quiz, PokéPuzzle, Damage Calc, Tier List, continuous Lv.1–100 stat scaling, scrollable live feed, and color-coded summary logs. |
-| **Release Factory & Verification** | GitHub Actions runs pytest, ESLint, TypeScript build, Vitest (`1,040+`), Playwright E2E, Docker `cd-verify`, **green-PR auto-merge**, **post-merge `main` CI dispatch**, and **pre-release effective SLOC tracking**. Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
+| **Modes, Tower & PvP (v1.0.2)** | Bilingual (EN/ZH) Neon Sticker UI with blue **Midnight** as the default for logged-out visitors and newly created accounts (six themes available; purple Dark is opt-in), endless **Battle Tower** with Home progress & summary history, **Champion Challenge** (5 Champions), **Daily Mimic Puzzle**, **PvP invite-code lobbies** (frontend + backend), **Pokémon Pool**, **Forum & Meta**, Daily Challenge, Quiz, PokéPuzzle, Damage Calc, Tier List, continuous Lv.1–100 stat scaling, scrollable live feed, and color-coded summary logs. |
+| **Release Factory & Verification** | GitHub Actions runs pytest (957 passed, 44 skipped at the final tree), ESLint, TypeScript build, Vitest (1,125 tests across 103 files), Playwright E2E, Docker `cd-verify`, **green-PR auto-merge**, **post-merge `main` CI dispatch**, and **pre-release effective SLOC tracking** (147,179 at v1.0.2). Daily deploys use Docker Compose / monolith; `deploy/k8s/` showcases K3s & Helm. |
 
 ---
 
@@ -89,6 +91,7 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 - [Showcase Site](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/)
 - [Project README](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim)
 - [Architecture](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/ARCHITECTURE.md)
+- [Code metrics v1.0.2](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/docs/releases/metrics-v1.0.2.md) · [Effective SLOC](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/CODE_STATS.md)
 - [API Contract](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/docs/api/API_CONTRACT.md)
 - [Deployment](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/DEPLOYMENT.md) · [Public Deployment Plan](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/docs/public-deployment-plan.md) · [K3s / Helm Demo](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/deploy/k8s/README.md)
 - [Changelog](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/CHANGELOG.md) · [Third-party notices](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim/blob/main/THIRD_PARTY_NOTICES.md)
@@ -111,7 +114,7 @@ Pokémon and all related names, sprites, and trademarks belong to Nintendo, Game
 
 - **在线展示站**：[GitHub Pages Showcase](https://pokemon-battle-sim-dev.github.io/pokemon-battle-sim/)
 - **主仓库**：[pokemon-battle-sim](https://github.com/pokemon-battle-sim-dev/pokemon-battle-sim)
-- **架构亮点**：引擎拆解为 7 个无循环依赖模块；收录 937 个招式；前端支持离线预加载、IndexedDB + Service Worker；提供玩家/对手双队伍拖拽构筑、实时属性覆盖评分、一屏免滚动战斗界面；AI 涵盖 `easy` / `normal` / `hard` / `expert` / `mcts` 五档并支持教学模式实时胜率提示。
-- **工程质量**：`61,566+` 有效 SLOC；pytest + Vitest（`1,042+`）+ Docker `cd-verify` 冒烟校验 + 全绿 PR 自动合并 + 合并后 `main` 二次 CI + 发版前代码量统计 + 仅正式版触发的单镜像/部署流程；提供 4 步向导、独立队伍仓库悬停预览卡片、GitHub 风格训练家主页与积分头衔、Sigmoid 高灵敏度 PUCT 招式+换人双推荐教练模式、冠军挑战、每日百变怪谜题、宝可梦池及双方 MVP 结算。
+- **架构亮点**：引擎拆解为 7 个无循环依赖模块；收录 937 个招式；前端支持离线预加载、IndexedDB + Service Worker；提供玩家/对手双队伍拖拽构筑、实时属性覆盖评分、一屏免滚动战斗界面；未登录访客与新建账户默认使用蓝色 Midnight 主题（另有五种可选主题）；AI 涵盖 `easy` / `normal` / `hard` / `expert` / `mcts` 五档并支持教学模式实时胜率提示。
+- **工程质量**：`147,179` 有效 SLOC（v1.0.2）；pytest（957 passed, 44 skipped）+ Vitest（`1,125` tests across `103` files）+ Docker `cd-verify` 冒烟校验 + 全绿 PR 自动合并 + 合并后 `main` 二次 CI + 发版前代码量统计 + 仅正式版触发的单镜像/部署流程；提供 4 步向导、独立队伍仓库悬停预览卡片、GitHub 风格训练家主页与积分头衔、Sigmoid 高灵敏度 PUCT 招式+换人双推荐教练模式、冠军挑战、每日百变怪谜题、宝可梦池及双方 MVP 结算。
 
 </details>
