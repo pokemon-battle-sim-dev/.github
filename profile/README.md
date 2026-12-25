@@ -34,43 +34,49 @@ What started as a **two-week course project** (a single-file Python/Streamlit pr
 ### Overview & Featured Matchup
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png?v=20261225" alt="Overview dashboard in the default blue theme with trainer greeting, featured Champion Challenge, Battle Tower, Daily Mimic and activity cards" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-landing.png?v=s53dc852ed23b" alt="Overview dashboard in the default blue theme with trainer greeting, featured Champion Challenge, Battle Tower, Daily Mimic and activity cards" width="100%">
 </p>
 
 | Team Builder & Defensive Coverage | Interactive 1,025-Species Pokédex |
 |---|---|
-| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png?v=20261225" alt="Team Builder showing a three-Pokémon squad, team rating, and live defensive type-coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png?v=20261225" alt="Interactive National Dex Pokédex with type filters and base stat totals" width="100%"> |
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-team-builder.png?v=s53dc852ed23b" alt="Team Builder showing a three-Pokémon squad, team rating, and live defensive type-coverage matrix" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pokedex.png?v=s53dc852ed23b" alt="Interactive National Dex Pokédex with type filters and base stat totals" width="100%"> |
 
 ### Unified Zero-Scroll Battle Arena — Desktop & Mobile
 
 <table>
   <tr>
     <th align="center" width="76%">Desktop Arena (1280×720 · Zero Scroll · MCTS Coach)</th>
-    <th align="center" width="24%">Mobile Arena (390×844)</th>
+    <th align="center" width="24%">Mobile Arena — Portrait (390×844)</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png?v=20261225" alt="Default-blue zero-scroll local desktop battle arena with Forretress against Sharpedo, HP cards and Coach-annotated moves" width="100%"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png?v=20261225" alt="Dedicated zero-scroll mobile battle arena with symmetric HUD cards and touch-friendly moves" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle.png?v=s53dc852ed23b" alt="Default-blue zero-scroll local desktop battle arena with Forretress against Sharpedo, HP cards and Coach-annotated moves" width="100%"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile.png?v=s53dc852ed23b" alt="Portrait zero-scroll mobile battle arena with symmetric HUD cards and touch-friendly move controls" width="100%"></td>
+  </tr>
+  <tr>
+    <th align="center" colspan="2">Mobile Arena — Landscape (844×390 · Zero Scroll)</th>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-mobile-landscape.png?v=s53dc852ed23b" alt="Landscape zero-scroll mobile battle arena with a wide 2×2 battlefield, symmetric HUD cards and touch-friendly move controls" width="100%"></td>
   </tr>
 </table>
 
 ### Post-Battle Summary & Full Combat Record
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=20261225" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-battle-summary.png?v=s53dc852ed23b" alt="Post-battle summary screen showing per-Pokémon damage stats, MVP badge, and filterable battle log" width="100%">
 </p>
 
 ### Champion Challenge, Pokémon Pool & Tier List Lab
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-champion.png?v=20261225" alt="Champion Challenge gauntlet featuring Cynthia, Lance, Steven Stone, Red, and Leon" width="100%">
+  <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-champion.png?v=s53dc852ed23b" alt="Champion Challenge gauntlet featuring Cynthia, Lance, Steven Stone, Red, and Leon" width="100%">
 </p>
 
 | Pokémon Pool (signed-out capture) | Interactive Tier List Lab |
 |---|---|
-| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pool.png?v=20261225" alt="Pokémon Pool in the default blue theme showing the signed-out empty state" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-tierlist.png?v=20261225" alt="Tier List Lab in the default blue theme showing today's themed pool and an unranked board" width="100%"> |
+| <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-pool.png?v=s53dc852ed23b" alt="Pokémon Pool in the default blue theme showing the signed-out empty state" width="100%"> | <img src="https://raw.githubusercontent.com/pokemon-battle-sim-dev/pokemon-battle-sim/main/docs/assets/screenshot-tierlist.png?v=s53dc852ed23b" alt="Tier List Lab in the default blue theme showing today's themed pool and an unranked board" width="100%"> |
 
-All nine captures are cold, logged-out visits on the default blue **Midnight** theme, regenerated on 2026-12-25 from the final v1.0.2 source. Greeting, Daily content and Tier List pools vary by date; quick-starter rolls vary by run, and the signed-out Pool capture shows its empty state.
+All ten captures are cold, logged-out visits on the default blue **Midnight** theme, regenerated on 2026-12-25 from the final v1.0.2 source. They cover the desktop arena and dedicated mobile portrait (390×844) and landscape (844×390) layouts. Greeting, Daily content and Tier List pools vary by date; quick-starter rolls vary by run, and the signed-out Pool capture shows its empty state.
 
 ---
 
